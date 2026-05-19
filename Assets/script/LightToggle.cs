@@ -6,7 +6,7 @@ public class LightChange : MonoBehaviour
 
     private bool isOn = false;
 
-    private void OnTriggerEnter(Collider other)
+    public void ToggleLight()
     {
         isOn = !isOn;
 
